@@ -1,5 +1,11 @@
 # Growing Kids Homepage Design
 
+## December 9, 2026 — anniversary integration and readiness
+
+The existing 80-second anniversary video from growingkids.com is now incorporated in the homepage's approved anniversary strip. Standard logo, warm palette and typography remain. A 21 KB official WebP poster links directly to Vimeo and upgrades to a deliberate-play 16:9 embed with keyboard focus transfer, native controls and supplied English auto-generated captions. No video player loads before activation. Responsive layouts and actual playback passed; the 1995/1996 source conflict remains visible for review. Bryan authorized this and the following source-supported completion work for Cloudflare staging on December 9. The release result and exact remaining dependencies are recorded in [current release evidence](outputs/evidence/finish-and-publish-2026-12-09/review.md). Production launch remains separate.
+
+The approved Difference layout now includes six factual sections, six attributable parent excerpts and real client photography. Twenty checked spring 2026 survey excerpts supply all ten center pages and the filterable Reviews page; no respondent photo identities or ratings are inferred. Program preparation, a typical daily routine and closure explanations use supplied guides and the published handbook. Location/city structured data and page-specific social imagery match retained content. Interactive enhancements share one 5.3 KB script entry. The existing palette, typography, navigation and three CTA choices remain.
+
 ## Current stage — November 19, 2026
 
 Bryan reports the homepage approved and authorizes the complete remaining source-supported site build under `2026-11-19/growing-kids/remaining-pages-build`. Preserve the approved design; build/review Ireland Road and Preschool templates, then all remaining pages and native flows. Historical approval-pending and no-supporting-pages gates below are superseded. Full authority, source hierarchy, boundaries, progress and next step are at the top of `outputs/CONTINUE-HERE.md`; read the active assignment there. Bryan explicitly authorized committing and pushing the remaining pages to Cloudflare staging on November 19 for full-site review. This authorization excludes production cutover, real submissions, Calendar changes and stakeholder messages.

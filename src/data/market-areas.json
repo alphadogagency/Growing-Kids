@@ -1,0 +1,78 @@
+{
+  "south-bend": [
+    "South Bend",
+    "Mishawaka",
+    "Granger",
+    "Osceola",
+    "Roseland",
+    "Notre Dame",
+    "New Carlisle",
+    "North Liberty",
+    "St. Joseph County"
+  ],
+  "plymouth": [
+    "Plymouth",
+    "Bremen",
+    "Argos",
+    "Culver",
+    "LaPaz",
+    "Bourbon",
+    "Lakeville",
+    "Walkerton",
+    "Marshall County"
+  ],
+  "valparaiso": [
+    "Valparaiso",
+    "Wheeler",
+    "Portage",
+    "Kouts",
+    "Hebron",
+    "Washington Township",
+    "Porter County"
+  ],
+  "warsaw": [
+    "Warsaw",
+    "Winona Lake",
+    "Leesburg",
+    "Pierceton",
+    "North Webster",
+    "Syracuse",
+    "Claypool",
+    "Silver Lake",
+    "Mentone",
+    "Milford",
+    "Kosciusko County"
+  ],
+  "elkhart": [
+    "Elkhart",
+    "Dunlap",
+    "Simonton Lake",
+    "Bristol",
+    "Osceola",
+    "Middlebury",
+    "Jimtown",
+    "Elkhart County"
+  ],
+  "chesterton": [
+    "Chesterton",
+    "Porter",
+    "Burns Harbor",
+    "Dune Acres",
+    "Beverly Shores",
+    "Liberty Township",
+    "Jackson Township",
+    "Portage",
+    "Porter County"
+  ],
+  "goshen": [
+    "Goshen",
+    "Dunlap",
+    "Waterford Mills",
+    "New Paris",
+    "Wakarusa",
+    "Millersburg",
+    "Middlebury",
+    "Syracuse",
+    "Elkhart County"
+  ]
+}

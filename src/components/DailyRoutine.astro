@@ -1,0 +1,25 @@
+---
+const routine = [
+  ['7 AM', 'Morning snack'],
+  ['9 AM', 'Breakfast'],
+  ['11:30 AM', 'Lunch'],
+  ['12:30–2:30 PM', 'Rest or quiet activities'],
+  ['3 PM', 'Afternoon snack'],
+];
+---
+<div class="daily-routine" id="daily-routine">
+  <h2>A typical day, with room to adapt.</h2>
+  <p>Meals and rest give toddlers and preschoolers a familiar rhythm. Between them, teachers make time for individual, small-group and whole-class learning, indoor play and outdoor time when weather allows.</p>
+  <div class="wide-table">
+    <table>
+      <caption>Typical toddler and preschool routine from the Growing Kids enrollment guide</caption>
+      <thead><tr><th scope="col">Time</th><th scope="col">Part of the day</th></tr></thead>
+      <tbody>{routine.map(([time, activity]) => <tr><th scope="row">{time}</th><td>{activity}</td></tr>)}</tbody>
+    </table>
+  </div>
+  <div class="day-rhythm routine-notes">
+    <article><h3>Infants follow their own rhythm.</h3><p>Feeding, sleep and care follow each baby’s individual needs. The parent handbook lists infant care from 7 AM to 6 PM.</p><a class="text-link" href="/programs/infants/">Explore infant care</a></article>
+    <article><h3>School age care fits around school.</h3><p>Before and after school routines differ from full-day care during breaks. Your center can explain transportation, activities and the current school calendar.</p><a class="text-link" href="/programs/school-age-care/">Explore school age care</a></article>
+  </div>
+  <p class="source-context">Classroom activities and meal times can vary. Infants follow individual routines, and children who do not fall asleep after 30 minutes of rest have a quiet alternative activity. See the <a href="/resources/Growing-Kids_Parent-Handbook_2025.pdf">published parent handbook</a> and your classroom’s posted schedule.</p>
+</div>

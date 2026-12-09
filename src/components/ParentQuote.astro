@@ -1,0 +1,28 @@
+---
+interface Review {
+  name: string;
+  center: string;
+  quote: string;
+  source?: string;
+  sourceLabel?: string;
+  photo?: string;
+}
+interface Props {
+  review: Review;
+  anchorId?: string;
+  filterable?: boolean;
+}
+const {review, anchorId, filterable = false} = Astro.props;
+---
+<blockquote class="quote parent-quote" id={anchorId} data-review-center={filterable ? review.center : undefined}>
+  <p>“{review.quote}”</p>
+  <footer class="quote-attribution">
+    {review.photo && <img class="parent-badge" src={review.photo} alt="" width="48" height="48" loading="lazy"/>}
+    <div>
+      <cite>{review.name} · {review.center || 'Center not specified in the original story'}</cite>
+      {review.source
+        ? <a class="quote-source" href={review.source}>Read the published parent story</a>
+        : <span class="quote-source">{review.sourceLabel}</span>}
+    </div>
+  </footer>
+</blockquote>

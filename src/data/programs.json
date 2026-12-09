@@ -31,7 +31,7 @@
         "Art, pretend play and time together give children ways to practice new skills."
       ]
     ],
-    "bring": "Ask your center for its classroom supply list, rest-time items and guidance on extra clothing. Share any care needs with your director before your child’s first day.",
+    "bring": "The Growing Kids enrollment guide recommends these everyday supplies. Your teacher can explain the classroom’s storage and rest-time routine. Rest-time items go home at the end of the week to be washed and returned clean on Monday.",
     "quotes": [
       {
         "name": "Kelsey",
@@ -46,7 +46,12 @@
         "center": "E 200 North, Warsaw"
       }
     ],
-    "shootImage": "preschool-discovery"
+    "shootImage": "preschool-discovery",
+    "packing": [
+      "Two extra outfits",
+      "A blanket for rest time and an optional fitted crib sheet",
+      "A familiar rest-time comfort item if your child prefers one"
+    ]
   },
   {
     "slug": "infants",
@@ -79,7 +84,7 @@
         "Share changes in routines and care needs with your child’s teachers."
       ]
     ],
-    "bring": "Review the infant feeding plan, breast milk procedures and safe sleep information with your center. Your teacher will explain what to label and bring.",
+    "bring": "Before the first day, review the feeding plan, breast milk procedures and safe sleep information with your center. Your teacher will explain how to label and store your child’s supplies.",
     "quotes": [
       {
         "name": "Kayla",
@@ -94,7 +99,13 @@
         "center": ""
       }
     ],
-    "shootImage": "infant-play"
+    "shootImage": "infant-play",
+    "packing": [
+      "An unopened package of diapers and wipes",
+      "Two or three extra outfits",
+      "Two or three bottles with lids as an emergency spare supply",
+      "A pacifier or diaper ointment, if needed"
+    ]
   },
   {
     "slug": "toddlers",
@@ -127,7 +138,7 @@
         "Meals, rest and familiar routines support the day."
       ]
     ],
-    "bring": "Ask your center about extra clothes, rest-time items and toileting supplies. Teachers can help you plan for your child’s current stage.",
+    "bring": "The Growing Kids enrollment guide recommends these everyday supplies. Your teacher can explain the classroom’s storage and rest-time routine. Rest-time items go home at the end of the week to be washed and returned clean on Monday.",
     "quotes": [
       {
         "name": "Brittney",
@@ -142,7 +153,13 @@
         "center": ""
       }
     ],
-    "shootImage": "toddler-play"
+    "shootImage": "toddler-play",
+    "packing": [
+      "Two extra outfits, plus underwear, socks and shoes if potty training",
+      "Diapers, wipes and diaper ointment as needed",
+      "A blanket for rest time and an optional fitted crib sheet",
+      "A familiar rest-time comfort item if your child prefers one"
+    ]
   },
   {
     "slug": "school-age-care",
@@ -175,7 +192,7 @@
         "Ask your center about full-day care, school transportation and upcoming closures."
       ]
     ],
-    "bring": "Check transportation arrangements and permission forms with your center. Bring schoolwork when needed and ask about supplies for full-day care.",
+    "bring": "Plan with your center for the school calendar, transportation and any scheduled activities. Check the current activity list before packing for full-day care.",
     "quotes": [
       {
         "name": "Marissa",
@@ -190,7 +207,12 @@
         "center": "State Road 23, South Bend"
       }
     ],
-    "shootImage": "classroom-art"
+    "shootImage": "classroom-art",
+    "packing": [
+      "A change of clothes and outdoor clothing for the weather",
+      "Schoolwork or homework when needed",
+      "Completed transportation and activity permissions requested by your center"
+    ]
   },
   {
     "slug": "camps",
@@ -223,7 +245,7 @@
         "Field trips vary by center and season. Ask about the current schedule."
       ]
     ],
-    "bring": "Your center will provide the current camp packing list and field-trip permissions. Confirm clothing, meals and any trip-specific items before camp begins.",
+    "bring": "Plan with your center for the school calendar, transportation and any scheduled activities. Check the current activity list before packing for full-day care.",
     "quotes": [
       {
         "name": "Cara",
@@ -238,6 +260,11 @@
         "center": ""
       }
     ],
-    "shootImage": "outdoor-slide"
+    "shootImage": "outdoor-slide",
+    "packing": [
+      "A change of clothes and outdoor clothing for the weather",
+      "A swimsuit, towel and closed-toe water shoes when your center schedules water play",
+      "Completed field-trip permissions requested by your center"
+    ]
   }
 ]

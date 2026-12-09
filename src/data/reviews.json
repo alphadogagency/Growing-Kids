@@ -2,7 +2,7 @@
   {
     "name": "Sarah",
     "center": "E 200 North, Warsaw",
-    "quote": "The past 30 days at the Warsaw center have been fantastic. Honestly, for my children\u2019s ongoing development coming to Growing Kids I feel was the best decision I made.",
+    "quote": "The past 30 days at the Warsaw center have been fantastic. Honestly, for my children’s ongoing development coming to Growing Kids I feel was the best decision I made.",
     "source": "/testimonial/the-best-decision-i-made/"
   },
   {
@@ -26,7 +26,7 @@
   {
     "name": "Kelsey",
     "center": "",
-    "quote": "I absolutely love this daycare as do my children. We have been with Growing Kids for almost 8 years! My children have always called daycare \u201cschool\u201d and that\u2019s just what it is. The children have time to play of course, but everything they do is centered on learning.",
+    "quote": "I absolutely love this daycare as do my children. We have been with Growing Kids for almost 8 years! My children have always called daycare “school” and that’s just what it is. The children have time to play of course, but everything they do is centered on learning.",
     "source": "/testimonial/i-absolutely-love-this-daycare-as-do-my-children/"
   },
   {
@@ -34,5 +34,145 @@
     "center": "State Road 23, South Bend",
     "quote": "My kids were at Growing Kids SR23 for a total of 7 years. We still use GK for summer camp, winter camp, spring camp, and the occasional day off school.",
     "source": "/testimonial/our-family-loves-the-teachers-and-staff-at-gk/"
+  },
+  {
+    "id": "parent-goshen-center-1",
+    "name": "Ebony",
+    "center": "Elkhart Road, Goshen",
+    "quote": "The hours and how amazing they are with kids as well as the snacks they provide",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-goshen-center-2",
+    "name": "Megan",
+    "center": "Elkhart Road, Goshen",
+    "quote": "teachers are helpful & daycare works with my work schedule.",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-north-bendix-dr-1",
+    "name": "Amy",
+    "center": "Bendix Drive, South Bend",
+    "quote": "The staff - you all made us feel welcome and not like a burden or problem from day 1",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-north-bendix-dr-2",
+    "name": "Rachel",
+    "center": "Bendix Drive, South Bend",
+    "quote": "the staff! They treat my boys so well. We love it here!",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-chesterton-1",
+    "name": "Guiliano",
+    "center": "11th Street, Chesterton",
+    "quote": "a safe place for my child where children are treated well.",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-chesterton-2",
+    "name": "Danielle",
+    "center": "11th Street, Chesterton",
+    "quote": "The way my child is cared for and attended to is unmatched. We love growing kids Chesterton!",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-elkhart-1",
+    "name": "Corinna",
+    "center": "Bristol Street, Elkhart",
+    "quote": "To socialize the kids and to help them learn more.",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-elkhart-2",
+    "name": "Michael",
+    "center": "Bristol Street, Elkhart",
+    "quote": "The structure, lessons, teachers, and everyone has been amazing!",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-warsaw-1",
+    "name": "Christina",
+    "center": "E 200 North, Warsaw",
+    "quote": "My child enjoys being here. He enjoys seeing his teachers & friends.",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-warsaw-2",
+    "name": "Viviana",
+    "center": "E 200 North, Warsaw",
+    "quote": "Friendly my kiddos have been going here about 5 years",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-plymouth-1",
+    "name": "Alex",
+    "center": "Miller Drive, Plymouth",
+    "quote": "Consistent high quality care. My children are genuinely cared for",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-plymouth-2",
+    "name": "Jordyn",
+    "center": "Miller Drive, Plymouth",
+    "quote": "Amazing staff and safe environment! Family also attends and loves it!",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-state-road-23-1",
+    "name": "Paige",
+    "center": "State Road 23, South Bend",
+    "quote": "The family feel of the environment! It felt very comfortable & like home even from the first tour!",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-state-road-23-2",
+    "name": "Jean",
+    "center": "State Road 23, South Bend",
+    "quote": "I have seen my kids grown amazingly, I’m satisfied by the progress and development for my kids, thanks to the school for putting a lot of effort to make change of these kids lives",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-ireland-road-1",
+    "name": "Sarah",
+    "center": "Ireland Road, South Bend",
+    "quote": "I love the staff. I also love the location and my daughter really enjoys it there.",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-ireland-road-2",
+    "name": "Morgan",
+    "center": "Ireland Road, South Bend",
+    "quote": "Growing kids provides a safe and loving learning environment for my kids. They love it!",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-valparaiso-1",
+    "name": "Emily",
+    "center": "Campbell Street, Valparaiso",
+    "quote": "The care given to my child, convenience of hours and location, meals provided, safe and loving environment",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-valparaiso-2",
+    "name": "Ashley",
+    "center": "Campbell Street, Valparaiso",
+    "quote": "The extracurricular activities including the park and main Street.",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-eastport-in-valparaiso-1",
+    "name": "Josh",
+    "center": "Eastport Centre, Valparaiso",
+    "quote": "The staff and teachers at East Port are absolutely unmatched. Their love and dedication to our kids has truly been amazing to witness.",
+    "sourceLabel": "Parent survey · Spring 2026"
+  },
+  {
+    "id": "parent-eastport-in-valparaiso-2",
+    "name": "Ela",
+    "center": "Eastport Centre, Valparaiso",
+    "quote": "We immediately felt at ease after our tour of the school. The school is REALLY clean, safe, welcoming, has age-appropriate environments for each stage, excellent values, curriculum, and well-established operating policies.",
+    "sourceLabel": "Parent survey · Spring 2026"
   }
 ]
