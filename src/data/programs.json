@@ -2,11 +2,11 @@
   {
     "slug": "preschool",
     "name": "Preschool",
-    "age": "3\u20135 years",
+    "age": "3–5 years",
     "headline": "Big discoveries. Ready for kindergarten.",
     "intro": "Growing Kids preschool builds academic, social and physical skills through hands-on learning. Children explore new ideas, practice everyday skills and make friends as they get ready for kindergarten.",
-    "image": "early-writing.webp",
-    "alt": "A child practicing writing at a classroom table",
+    "image": "corey/preschool-discovery-1280.webp",
+    "alt": "A child making paint tracks with a toy truck at a classroom table",
     "learn": [
       "Stories, language and early writing",
       "Counting, patterns and hands-on discovery",
@@ -31,21 +31,22 @@
         "Art, pretend play and time together give children ways to practice new skills."
       ]
     ],
-    "bring": "Ask your center for its classroom supply list, rest-time items and guidance on extra clothing. Share any care needs with your director before your child\u2019s first day.",
+    "bring": "Ask your center for its classroom supply list, rest-time items and guidance on extra clothing. Share any care needs with your director before your child’s first day.",
     "quotes": [
       {
         "name": "Kelsey",
-        "quote": "My children have always called daycare \u201cschool\u201d and that\u2019s just what it is. The children have time to play of course, but everything they do is centered on learning.",
+        "quote": "My children have always called daycare “school” and that’s just what it is. The children have time to play of course, but everything they do is centered on learning.",
         "source": "/testimonial/i-absolutely-love-this-daycare-as-do-my-children/",
         "center": ""
       },
       {
         "name": "Sarah",
-        "quote": "My three year old in the last month\u2019s vocabulary has exploded and I know much of that is thanks to your teachers.",
+        "quote": "My three year old in the last month’s vocabulary has exploded and I know much of that is thanks to your teachers.",
         "source": "/testimonial/the-best-decision-i-made/",
         "center": "E 200 North, Warsaw"
       }
-    ]
+    ],
+    "shootImage": "preschool-discovery"
   },
   {
     "slug": "infants",
@@ -53,17 +54,17 @@
     "age": "6 weeks until walking",
     "headline": "A gentle beginning, together.",
     "intro": "Growing Kids infant care welcomes babies from six weeks until walking. Individual attention, familiar feeding and nap routines and daily communication help families stay connected as babies grow.",
-    "image": "centers/eastport-in-valparaiso-0.webp",
-    "alt": "A baby sleeping in a colorful infant room seat",
+    "image": "corey/infant-play-1280.webp",
+    "alt": "An infant exploring toys at a Growing Kids play station",
     "learn": [
       "Early communication and connection",
       "Exploring through touch, sight and sound",
-      "Movement at your baby\u2019s pace"
+      "Movement at your baby’s pace"
     ],
     "day": [
       [
-        "Your baby\u2019s rhythm",
-        "Feeding and sleep routines follow your baby\u2019s needs."
+        "Your baby’s rhythm",
+        "Feeding and sleep routines follow your baby’s needs."
       ],
       [
         "Time together",
@@ -75,7 +76,7 @@
       ],
       [
         "Stay connected",
-        "Share changes in routines and care needs with your child\u2019s teachers."
+        "Share changes in routines and care needs with your child’s teachers."
       ]
     ],
     "bring": "Review the infant feeding plan, breast milk procedures and safe sleep information with your center. Your teacher will explain what to label and bring.",
@@ -92,7 +93,8 @@
         "source": "/testimonial/growing-kids-is-accommodating-with-every-childs-needs/",
         "center": ""
       }
-    ]
+    ],
+    "shootImage": "infant-play"
   },
   {
     "slug": "toddlers",
@@ -100,8 +102,8 @@
     "age": "Walking to 3 years",
     "headline": "Small steps. A bigger world.",
     "intro": "Growing Kids toddler and young preschool care gives children from walking to age 3 room to move, explore and connect. Stories, art and hands-on play help children practice language, independence and friendships.",
-    "image": "painting.webp",
-    "alt": "A young child exploring paint during a classroom activity",
+    "image": "corey/toddler-play-1280.webp",
+    "alt": "A young child waving while playing on Main Street",
     "learn": [
       "First friendships and taking turns",
       "Language through stories and conversation",
@@ -125,7 +127,7 @@
         "Meals, rest and familiar routines support the day."
       ]
     ],
-    "bring": "Ask your center about extra clothes, rest-time items and toileting supplies. Teachers can help you plan for your child\u2019s current stage.",
+    "bring": "Ask your center about extra clothes, rest-time items and toileting supplies. Teachers can help you plan for your child’s current stage.",
     "quotes": [
       {
         "name": "Brittney",
@@ -135,20 +137,21 @@
       },
       {
         "name": "Brooke",
-        "quote": "All of the teachers in the Toddler 2 room have been so amazing with Sam, there was no question that Mason wouldn\u2019t be safe and cared for as well.",
+        "quote": "All of the teachers in the Toddler 2 room have been so amazing with Sam, there was no question that Mason wouldn’t be safe and cared for as well.",
         "source": "/testimonial/his-teachers-love-him-almost-as-much-as-you-do/",
         "center": ""
       }
-    ]
+    ],
+    "shootImage": "toddler-play"
   },
   {
     "slug": "school-age-care",
     "name": "School Age Care",
-    "age": "5\u201312 years",
+    "age": "5–12 years",
     "headline": "Before school. After school. Still growing.",
     "intro": "Growing Kids school age care supports children ages 5 to 12 before and after school, with care during school breaks and closures. Children have time for homework, indoor and outdoor play and friendships.",
-    "image": "outdoor-play.webp",
-    "alt": "Children playing together outdoors at Growing Kids",
+    "image": "corey/classroom-art-1280.webp",
+    "alt": "Children and staff creating artwork together at a classroom table",
     "learn": [
       "Friendships and group activities",
       "Independent play and creative choices",
@@ -186,16 +189,17 @@
         "source": "/testimonial/our-family-loves-the-teachers-and-staff-at-gk/",
         "center": "State Road 23, South Bend"
       }
-    ]
+    ],
+    "shootImage": "classroom-art"
   },
   {
     "slug": "camps",
     "name": "Camps",
-    "age": "5\u201312 years",
-    "headline": "School\u2019s out. Curiosity stays.",
+    "age": "5–12 years",
+    "headline": "School’s out. Curiosity stays.",
     "intro": "Growing Kids camps give children ages 5 to 12 hands-on activities, friendships and opportunities to explore during summer and school breaks. Ask your center for its current camp schedule and planned trips.",
-    "image": "outdoor-play.webp",
-    "alt": "Children enjoying an outdoor play area",
+    "image": "corey/outdoor-slide-1280.webp",
+    "alt": "A green slide in a fenced Growing Kids outdoor play area",
     "learn": [
       "Arts, crafts and science activities",
       "Making friends through shared experiences",
@@ -233,6 +237,7 @@
         "source": "/testimonial/his-teachers-love-him-almost-as-much-as-you-do/",
         "center": ""
       }
-    ]
+    ],
+    "shootImage": "outdoor-slide"
   }
 ]

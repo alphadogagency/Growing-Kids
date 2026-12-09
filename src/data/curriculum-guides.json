@@ -1,0 +1,34 @@
+[
+  {
+    "program": "infants",
+    "label": "Birth to 12 months",
+    "path": "/resources/growing-kids-curriculum-0-12-months.pdf",
+    "pages": 5,
+    "size": "1.7 MB",
+    "description": "Responsive conversations, exploring objects, social connection and early movement."
+  },
+  {
+    "program": "toddlers",
+    "label": "12 to 24 months",
+    "path": "/resources/growing-kids-curriculum-12-24-months.pdf",
+    "pages": 5,
+    "size": "1.6 MB",
+    "description": "New words, simple problem-solving, shared play and growing coordination."
+  },
+  {
+    "program": "toddlers",
+    "label": "24 to 36 months",
+    "path": "/resources/growing-kids-curriculum-24-36-months.pdf",
+    "pages": 5,
+    "size": "1.6 MB",
+    "description": "Books and conversation, pretend play, feelings and everyday physical skills."
+  },
+  {
+    "program": "preschool",
+    "label": "3 to 5 years",
+    "path": "/resources/growing-kids-curriculum-3-5-years.pdf",
+    "pages": 13,
+    "size": "2.6 MB",
+    "description": "Language, early math, science, relationships, creative expression and movement."
+  }
+]

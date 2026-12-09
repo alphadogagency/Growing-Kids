@@ -13,3 +13,7 @@
 .archive-quote{margin:0}.archive-quote p{font-size:1.15rem}.archive-quote cite{display:block;margin-top:1.5rem;font-style:normal;font-weight:700}
 
 .video-frame{aspect-ratio:16/9;background:var(--ink);border-radius:10px;overflow:hidden}.video-trigger{position:relative;display:block;border:0;padding:0;width:100%;height:100%;cursor:pointer;color:white;background:var(--ink);font:800 .9rem var(--head)}.video-trigger>img{width:100%;height:100%;object-fit:cover;display:block;border-radius:0}.video-play{position:absolute;bottom:12px;left:12px;padding:8px 14px;background:var(--ink);border-radius:999px}.video-trigger:hover .video-play{background:var(--red)}.video-frame iframe{display:block;border:0;width:100%;height:100%}
+
+.video-proof{width:min(100%,760px);margin:2rem auto 0}
+
+.program-guides{padding-top:2.5rem}

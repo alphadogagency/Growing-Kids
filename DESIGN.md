@@ -39,3 +39,18 @@ Two screenshot-only independent critic passes, fresh gpt-6.2-astra contexts, cap
 Motion inherits the homepage’s 700ms bounded fade-plus-rise on meaningful below-fold groups. No hero delay. Default visible, focus/anchor settlement and reduced-motion load/change fallback retained. QA records actual progression and any unsupported runtime emulation. Staging noindex remains. Title pattern on locations intentionally follows the explicit November brief even where >60 characters; final human metadata review remains open.
 
 November19 final: full-site local review build verified at1440/1024/390px. Actual reveals and CSP script-blocked fallbacks checked; runtime reduced-motion preference unavailable. Three sourced homepage quotes added without attributing them to video speakers. See outputs/evidence/remaining-pages-2026-11-19/review.md and prompt-log.md. Publication and outstanding content/provider/launch checks remain separate.
+
+
+## December 9, 2026 — supplied media refresh
+
+Bryan authorized adding Kyle's new photos and videos to existing pages. Nine real photos from Corey's delivered shoot now fill selected approved placements; two short silent, click-to-play native videos show classroom and infant activity. Home keeps five photo/video placements and its icon-led Difference section. Responsive WebP images, native controls, preload-none and written video descriptions preserve performance and accessible playback. Hero cropping was checked at desktop, intermediate and mobile widths. No center or director identity was inferred from unlabeled shoot filenames. Genuine founder/center photos and existing parent testimonials remain.
+
+Local implementation only; no new staging deployment. See [December 9 media review](outputs/evidence/corey-media-2026-12-09/review.md) for provenance, QA and next joint folder review. Existing content, provider, tracking and launch gates remain.
+
+## December 9, 2026 — supplied curriculum and parent resources
+
+After authenticated folder review, Bryan authorized supported content reconciliation. Curriculum now explains the supplied learning areas and links four original age-specific guides; the relevant guides also appear on infant, toddler and preschool pages. Tour preparation presents six parent comparison questions and the supplied printable guide. Resources and FAQ link these additions using the existing typography, palette and restrained two-column layouts, collapsing to one column on mobile. Guide age bands do not redefine enrollment eligibility, and comparison questions do not make unverified center-policy promises.
+
+No redesign or new visual approval gate. Original PDFs remain unmodified; native download links include descriptive titles, page counts and sizes. HTML summaries provide readable context, but the image-based source PDFs are not claimed fully accessible. Existing photos/videos, routes, policies and newer ELM/Conscious Discipline direction remain intact. Desktop, intermediate and mobile layout checks and actual downloads passed. Local and unpublished; see [supplied-content review](outputs/evidence/supplied-content-2026-12-09/review.md).
+
+December 9 publication authorization supersedes the local-only status above: Bryan requested commit/push of both reviewed updates to the existing Cloudflare staging site. This release remains a review build, with no production cutover or resolution of the retained provider, tracking and final factual questions. Publication evidence is recorded in `outputs/evidence/staging-publication-2026-12-09/review.md`.

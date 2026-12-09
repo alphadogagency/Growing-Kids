@@ -1,0 +1,42 @@
+---
+type Clip = 'classroom-discovery' | 'infant-exploration';
+interface Props { clip: Clip; }
+const { clip } = Astro.props;
+const descriptions = {
+  'classroom-discovery': {
+    title: 'Classroom discovery',
+    duration: '11 seconds',
+    text: 'Colorful building toys fill a classroom activity bin. Children and a teacher then work together on wooden puzzles at a classroom table.',
+  },
+  'infant-exploration': {
+    title: 'Little moments of discovery',
+    duration: '12 seconds',
+    text: 'A baby plays beside low classroom shelves. Another baby explores toys on the floor and crawls toward the play area.',
+  },
+};
+const video = descriptions[clip];
+const captionId = `${clip}-caption`;
+---
+<figure class="shoot-video" data-shoot="corey-2026-11">
+  <video controls playsinline muted preload="none" width="1280" height="720"
+    poster={`/images/corey/${clip}-poster.webp`}
+    aria-label={video.title} aria-describedby={captionId}>
+    <source src={`/videos/${clip}.mp4`} type="video/mp4" />
+    <p><a href={`/videos/${clip}.mp4`}>Watch {video.title.toLowerCase()}</a>.</p>
+  </video>
+  <figcaption id={captionId}>
+    <strong>{video.title}</strong><span>{video.duration} · Silent footage from Growing Kids</span>
+  </figcaption>
+  <details><summary>Video description</summary><p>{video.text}</p></details>
+</figure>
+<style>
+  .shoot-video{margin:0;width:100%;min-width:0}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:var(--ink);border-radius:12px}
+  video:focus-visible{outline:3px solid var(--ink);outline-offset:5px}
+  figcaption{padding-top:.8rem;line-height:1.5}
+  figcaption strong{display:block;font:800 1.15rem var(--head)}
+  figcaption span{display:block;font-size:.85rem;margin-top:.25rem}
+  details{font-size:.85rem;margin-top:.6rem}
+  summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:.35rem 0}
+  details p{margin:.5rem 0 0;line-height:1.6}
+</style>

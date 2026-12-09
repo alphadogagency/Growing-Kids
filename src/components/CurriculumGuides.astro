@@ -1,0 +1,26 @@
+---
+import guides from '../data/curriculum-guides.json';
+interface Props { program?: string; }
+const { program } = Astro.props;
+const selected = program ? guides.filter(guide => guide.program === program) : guides;
+---
+{selected.length > 0 && <div class="curriculum-guides" id="learning-guides">
+  <h2>Explore learning by age.</h2>
+  <p>Growing Kids’ curriculum guides show the skills and activities children explore as they grow. Ask your teacher how these experiences fit your child’s classroom.</p>
+  <ul class="guide-list">
+    {selected.map(guide => <li>
+      <a href={guide.path} download>{guide.label} <span>Download PDF · {guide.pages} pages · {guide.size}</span></a>
+      <p>{guide.description}</p>
+    </li>)}
+  </ul>
+  <p class="guide-note">These age ranges organize the learning guides. Your center can explain classroom placement and your child’s daily routine.</p>
+</div>}
+<style>
+  .guide-list{list-style:none;padding:0;margin:1.5rem 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 3rem}
+  .guide-list li{border-top:1px solid var(--line);padding-top:1rem}
+  .guide-list a{display:inline-block;font:800 1.3rem var(--head);text-underline-offset:4px;padding:.25rem 0}
+  .guide-list a span{display:block;font:400 .85rem var(--body);margin-top:.4rem}
+  .guide-list p{margin:.7rem 0 0}
+  .guide-note{font-size:.9rem}
+  @media(max-width:700px){.guide-list{grid-template-columns:1fr;gap:1.25rem}}
+</style>

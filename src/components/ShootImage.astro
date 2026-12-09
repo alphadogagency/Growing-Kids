@@ -1,0 +1,15 @@
+---
+interface Props {
+  name: string;
+  alt: string;
+  eager?: boolean;
+  class?: string;
+  position?: string;
+}
+const {name, alt, eager=false, class:className, position='center'} = Astro.props;
+---
+<img class={className} src={`/images/corey/${name}-1280.webp`}
+  srcset={`/images/corey/${name}-640.webp 640w, /images/corey/${name}-1280.webp 1280w`}
+  sizes="(max-width:700px) calc(100vw - 40px), (max-width:1200px) 48vw, 600px"
+  alt={alt} width="1280" height="854" loading={eager?'eager':'lazy'}
+  fetchpriority={eager?'high':'auto'} style={`object-position:${position}`} data-shoot="corey-2026-11" />
