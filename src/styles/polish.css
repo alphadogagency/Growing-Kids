@@ -50,7 +50,8 @@
 .location-facts p::before{content:"";flex:none;width:20px;height:20px;margin-top:.12rem;background:var(--i-pin) center/contain no-repeat}
 .location-facts p:nth-of-type(2)::before{background-image:var(--i-phone)}
 .location-facts p:nth-of-type(3)::before{background-image:var(--i-clock)}
-.location-facts .button{margin-top:.9rem}
+.fact-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.location-facts .button{margin-top:0;min-height:48px;padding:13px 20px}
 
 /* ---------- Section rhythm ---------- */
 .section{padding-block:5rem}
@@ -247,6 +248,7 @@
   .location-hero{padding-bottom:2.75rem}
   .location-intro{grid-template-columns:1fr;gap:1.75rem}
   .location-facts{padding:1.2rem 1.25rem 1.3rem}
+  .location-facts .button.secondary{display:inline-flex;background:#fff}
   .split>img,.program-hero .split>img,.page-hero .split>img{height:auto}
   .contact-list,.packing-list.two-col{grid-template-columns:1fr}
   .program-grid{grid-template-columns:1fr 1fr;gap:.75rem}
