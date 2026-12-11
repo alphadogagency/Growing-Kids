@@ -20,11 +20,12 @@ const questions = [
   </div>
 </section>
 <style>
-  .tour-questions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 3rem;padding-left:1.6rem;margin:2rem 0}
-  .tour-questions li{padding-left:.4rem}
-  .tour-questions li::marker{font:800 1.2rem var(--head)}
-  .tour-questions h3{margin:0 0 .65rem}
-  .tour-questions p{margin:0}
+  .tour-questions{list-style:none;counter-reset:question;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding:0;margin:2rem 0}
+  .tour-questions li{counter-increment:question;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.4rem 1.4rem 1.5rem}
+  .tour-questions li::before{content:counter(question);display:grid;place-items:center;width:2.2rem;height:2.2rem;margin-bottom:.9rem;border-radius:50%;background:var(--sage-soft);font:800 1rem var(--head)}
+  .tour-questions h3{margin:0 0 .6rem;font-size:1.15rem}
+  .tour-questions p{margin:0;font-size:.97rem;line-height:1.6}
   .text-link span{font-weight:400;white-space:normal}
+  @media(max-width:1000px){.tour-questions{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:700px){.tour-questions{grid-template-columns:1fr}}
 </style>

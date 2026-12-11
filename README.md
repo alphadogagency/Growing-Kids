@@ -10,7 +10,7 @@ Read [project instructions](AGENTS.md), [business context](PRODUCT.md) and [desi
 
 Requires Node >=22.23.4. Run `npm ci` to install dependencies, `npm run dev -- --host 127.0.0.1 --port 43981` for development, and `npm run build` for static output in `dist/`.
 
-Cloudflare Pages target: build command `npm run build`, output directory `dist`. Hosting is not connected or deployed yet.
+Cloudflare Pages staging: https://growing-kids.pages.dev/, build command `npm run build`, output directory `dist`. Staging deployed November 3 following portable-lockfile repair `21ec08d`. The production custom domain has not been cut over.
 
 ## Layout
 

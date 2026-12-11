@@ -60,3 +60,22 @@ After authenticated folder review, Bryan authorized supported content reconcilia
 No redesign or new visual approval gate. Original PDFs remain unmodified; native download links include descriptive titles, page counts and sizes. HTML summaries provide readable context, but the image-based source PDFs are not claimed fully accessible. Existing photos/videos, routes, policies and newer ELM/Conscious Discipline direction remain intact. Desktop, intermediate and mobile layout checks and actual downloads passed. Local and unpublished; see [supplied-content review](outputs/evidence/supplied-content-2026-12-09/review.md).
 
 December 9 publication authorization supersedes the local-only status above: Bryan requested commit/push of both reviewed updates to the existing Cloudflare staging site. This release remains a review build, with no production cutover or resolution of the retained provider, tracking and final factual questions. Publication evidence is recorded in `outputs/evidence/staging-publication-2026-12-09/review.md`.
+
+
+## December 11, 2026 — supporting-page design pass
+
+Bryan asked for a designer's pass on every page after the homepage: layout, spacing, image sizing, video behaviour and finish only. Copy, slugs, links and SEO are unchanged (before/after builds: 191 pages, identical hrefs, titles, descriptions, canonicals and schema; the only visible-text change is the footer's Facebook/Instagram/YouTube words becoming labelled icons and separator dots becoming chips). The homepage layout is untouched; it only gains the shared footer icons and video lightbox.
+
+Rules added, all in `src/styles/polish.css` (loaded by `SiteLayout` after `site.css`; the homepage does not load it):
+
+- Text-only page heroes are centered with one icon from the existing vocabulary. Five icons were authored in the same style (`chat`, `question`, `calendar`, `support`, `document`) in `CareIcon.astro`.
+- Cards sit one step off their ground via `--card`: cream on paper, white on cream, sage or butter. Radius 12px, 1px `--line` border, no shadows or gradients.
+- Location hero: the 500px exterior photos were being stretched to 1180px. The photo now sits at a size it can hold, joined to the butter address card.
+- Lists: center links are pinned chips, program lists are arrowed rows or a five-card grid, PDFs carry a document mark, checklists use the sage check.
+- Parent and staff quotes are cards; the Reviews page is a three-column wall that still filters by center.
+- Locations: finder panel beside the map, then city rows with center cards. FAQ: card disclosures with plus/minus and topic chips.
+- The repeated three-way prompt on the Difference page is one compact bar; descriptions stay available to assistive technology.
+- Every video (parent YouTube stories, the Vimeo anniversary film, the two native clips) opens in a shared lightbox at up to 1120px with a Close button, Escape and click-outside; closing stops playback and returns focus. Without JavaScript the native clips keep their controls and the links still go to YouTube/Vimeo.
+- Footer social links are 44px icon buttons with accessible names.
+
+Checked at 1440px and 390px on location, program, Difference, Reviews, Locations, Team, Curriculum, Book a Tour, FAQ, Tuition, Programs, Pre-Register, Closings, city, Resources, tour, Request Information and Careers pages; no horizontal overflow or console errors. Local only; staging remains at `aa89cf4`.

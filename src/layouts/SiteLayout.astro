@@ -7,6 +7,7 @@ import CallToAction from '../components/CallToAction.astro';
 import '../styles/global.css';
 import '../styles/homepage-feedback.css';
 import '../styles/site.css';
+import '../styles/polish.css';
 const {title,description,breadcrumbs=[],schema=[],tourPath='/book-a-tour/',center='',cta=true,ogImage='/images/corey/main-street-play-1280.webp',ogImageAlt='Children playing in Growing Kids Main Street'}=Astro.props;
 const canonical=new URL(Astro.url.pathname,'https://growingkids.com').href;
 const graph=[{'@type':'Organization','@id':'https://growingkids.com/#organization',name:'Growing Kids Learning Centers',url:'https://growingkids.com/',logo:new URL('/standard-logo.png',assetOrigin).href,telephone:'+1-574-970-7500'}, {'@type':'BreadcrumbList',itemListElement:[{name:'Home',path:'/'},...breadcrumbs].map((b,i)=>({'@type':'ListItem',position:i+1,name:b.name,item:new URL(b.path,'https://growingkids.com').href}))},...schema];

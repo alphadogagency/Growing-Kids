@@ -1,5 +1,5 @@
 ---
-interface Props { kind: 'safety' | 'learning' | 'time' | 'play' | 'family' | 'teaching' | 'location'; }
+interface Props { kind: 'safety' | 'learning' | 'time' | 'play' | 'family' | 'teaching' | 'location' | 'chat' | 'question' | 'calendar' | 'support' | 'document'; }
 const { kind } = Astro.props;
 ---
 <svg class={`care-icon care-icon--${kind}`} viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -10,4 +10,9 @@ const { kind } = Astro.props;
   {kind === 'family' && <><path class="icon-fill-sage" d="M17 34 40 14l23 20v33H17Z"/><path class="icon-line" d="m10 40 30-26 30 26M17 34v33h46V34"/><path class="icon-line icon-detail" pathLength="1" d="M40 56 29 45c-7-8 5-16 11-7 6-9 18-1 11 7Z"/></>}
   {kind === 'teaching' && <><rect class="icon-fill-butter" x="13" y="14" width="54" height="39" rx="4"/><rect class="icon-line" x="13" y="14" width="54" height="39" rx="4"/><path class="icon-line" d="M40 53v15m-14 0h28M23 42h15"/><path class="icon-line icon-detail" pathLength="1" d="m34 29 7 7 15-13"/></>}
   {kind === 'location' && <><path class="icon-fill-sage" d="M40 72S16 49 16 31a24 24 0 0 1 48 0c0 18-24 41-24 41Z"/><path class="icon-line" d="M40 72S16 49 16 31a24 24 0 0 1 48 0c0 18-24 41-24 41Z"/><circle class="icon-line icon-detail" pathLength="1" cx="40" cy="31" r="9"/></>}
+  {kind === 'chat' && <><path class="icon-fill-sky" d="M14 16h52a4 4 0 0 1 4 4v32a4 4 0 0 1-4 4H38L24 68V56H14a4 4 0 0 1-4-4V20a4 4 0 0 1 4-4Z"/><path class="icon-line" d="M14 16h52a4 4 0 0 1 4 4v32a4 4 0 0 1-4 4H38L24 68V56H14a4 4 0 0 1-4-4V20a4 4 0 0 1 4-4Z"/><path class="icon-line icon-detail" pathLength="1" d="M40 47 31 38c-6-7 4-13 9-6 5-7 15-1 9 6Z"/></>}
+  {kind === 'question' && <><path class="icon-fill-butter" d="M14 16h52a4 4 0 0 1 4 4v32a4 4 0 0 1-4 4H38L24 68V56H14a4 4 0 0 1-4-4V20a4 4 0 0 1 4-4Z"/><path class="icon-line" d="M14 16h52a4 4 0 0 1 4 4v32a4 4 0 0 1-4 4H38L24 68V56H14a4 4 0 0 1-4-4V20a4 4 0 0 1 4-4Z"/><path class="icon-line icon-detail" pathLength="1" d="M33 30c0-9 14-9 14-1 0 5-7 5-7 11"/><path class="icon-line" d="M40 47v.5"/></>}
+  {kind === 'calendar' && <><rect class="icon-fill-sage" x="12" y="18" width="56" height="50" rx="5"/><rect class="icon-line" x="12" y="18" width="56" height="50" rx="5"/><path class="icon-line" d="M12 32h56M27 11v13m26-13v13"/><path class="icon-line icon-detail" pathLength="1" d="m29 49 8 8 15-16"/></>}
+  {kind === 'support' && <><path class="icon-fill-butter" d="M40 66 17 43c-14-16 10-33 23-15 13-18 37-1 23 15Z"/><path class="icon-line" d="M40 66 17 43c-14-16 10-33 23-15 13-18 37-1 23 15Z"/><path class="icon-line icon-detail" pathLength="1" d="m30 41 7 7 13-14"/></>}
+  {kind === 'document' && <><path class="icon-fill-sky" d="M20 10h28l14 14v46H20Z"/><path class="icon-line" d="M20 10h28l14 14v46H20Zm28 0v14h14"/><path class="icon-line icon-detail" pathLength="1" d="M29 38h22M29 48h22M29 58h14"/></>}
 </svg>
