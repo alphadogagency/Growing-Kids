@@ -283,3 +283,14 @@
   .button,.text-link::after,.program-list span::after{transition:none}
 }
 .section .wrap>p+h2,.section .wrap>ul+h2{margin-top:3rem}
+
+/* Director card and pre-registration note, December 14 2026 */
+.director-card{display:flex;align-items:center;gap:1rem;margin:1.5rem 0;padding:1rem 1.2rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
+.director-photo{flex:0 0 72px;width:72px;height:72px;border-radius:50%;background:var(--line)}
+.director-card p{margin:0}
+.director-card strong{display:block;font-size:1.2rem;line-height:1.25}
+.director-card p span{display:block;font-size:.95rem}
+.prereg-note{font-size:.95rem;line-height:1.5;margin:1rem 0 0}
+.location-facts .prereg-note{display:block;font-size:.85rem;margin-top:.9rem}
+.location-facts .prereg-note::before{content:none}
+.prereg-note+.button{margin-top:1.1rem}

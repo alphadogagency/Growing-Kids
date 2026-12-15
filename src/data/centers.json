@@ -18,12 +18,14 @@
     "observed_map_queries": [
       "Growing Kids Childcare Center, 17850 Ireland Rd South Bend, IN 46614"
     ],
-    "nap_status": "provisional; final citation sheet missing",
+    "nap_status": "matches final citation sheet from Growing Kids, December 14, 2026",
     "provider_render_status": "HTTP 200 app shell only; browser rendering and CRM receipt unverified",
     "source_url": "https://growingkids.com/locations/ireland-road/",
-    "provisional_address": "17850 Ireland Rd South Bend, IN 46614",
+    "provisional_address": "17850 Ireland Rd, South Bend, IN 46614",
     "provisional_phone": "(574) 299-4979",
-    "provisional_hours": "6:00 am - 6:00 pm (Mon-Fri)"
+    "provisional_hours": "6:00 am - 6:00 pm (Mon-Fri)",
+    "director": "Jessica White",
+    "director_title": "Center Director"
   },
   {
     "name": "State Road 23, South Bend",
@@ -44,12 +46,14 @@
     "observed_map_queries": [
       "Growing Kids Childcare Center, 17475 State Road 23 South Bend, IN 46635"
     ],
-    "nap_status": "provisional; final citation sheet missing",
+    "nap_status": "matches final citation sheet from Growing Kids, December 14, 2026",
     "provider_render_status": "HTTP 200 app shell only; browser rendering and CRM receipt unverified",
     "source_url": "https://growingkids.com/locations/state-road-23/",
-    "provisional_address": "17475 State Road 23 South Bend, IN 46635",
+    "provisional_address": "17475 State Road 23, South Bend, IN 46635",
     "provisional_phone": "(574) 273-9048",
-    "provisional_hours": "6:30 am - 6:00 pm (Mon-Fri)"
+    "provisional_hours": "6:30 am - 6:00 pm (Mon-Fri)",
+    "director": "Erin Hann",
+    "director_title": "Center Director"
   },
   {
     "name": "Bendix Drive, South Bend",
@@ -70,12 +74,14 @@
     "observed_map_queries": [
       "Growing Kids Childcare Center, 2601 N. Bendix Drive, South Bend, IN 46628"
     ],
-    "nap_status": "provisional; final citation sheet missing",
+    "nap_status": "matches final citation sheet from Growing Kids, December 14, 2026",
     "provider_render_status": "HTTP 200 app shell only; browser rendering and CRM receipt unverified",
     "source_url": "https://growingkids.com/locations/north-bendix-dr/",
-    "provisional_address": "2601 N. Bendix Drive, South Bend, IN 46628",
+    "provisional_address": "2601 N Bendix Dr, South Bend, IN 46628",
     "provisional_phone": "(574) 288-3992",
-    "provisional_hours": "5:45 am - 6:00 pm (Mon-Fri)"
+    "provisional_hours": "5:45 am - 6:00 pm (Mon-Fri)",
+    "director": "Mercedes Cobb",
+    "director_title": "Center Director"
   },
   {
     "name": "Bristol Street, Elkhart",
@@ -96,12 +102,14 @@
     "observed_map_queries": [
       "Growing Kids Childcare Center, 825 W Bristol Street, Elkhart, IN 46514"
     ],
-    "nap_status": "provisional; final citation sheet missing",
+    "nap_status": "matches final citation sheet from Growing Kids, December 14, 2026",
     "provider_render_status": "HTTP 200 app shell only; browser rendering and CRM receipt unverified",
     "source_url": "https://growingkids.com/locations/elkhart/",
-    "provisional_address": "825 W Bristol Street, Elkhart, IN 46514",
+    "provisional_address": "825 W Bristol St, Elkhart, IN 46514",
     "provisional_phone": "(574) 266-1800",
-    "provisional_hours": "4:30 am - 6:00 pm (Mon-Fri)"
+    "provisional_hours": "4:30 am - 6:00 pm (Mon-Fri)",
+    "director": "Heather Miller",
+    "director_title": "Center Director"
   },
   {
     "name": "Elkhart Road, Goshen",
@@ -122,12 +130,14 @@
     "observed_map_queries": [
       "Growing Kids Childcare Center, 3212 Elkhart Road, Goshen, IN 46526"
     ],
-    "nap_status": "provisional; final citation sheet missing",
+    "nap_status": "matches final citation sheet from Growing Kids, December 14, 2026",
     "provider_render_status": "HTTP 200 app shell only; browser rendering and CRM receipt unverified",
     "source_url": "https://growingkids.com/locations/goshen-center/",
-    "provisional_address": "3212 Elkhart Road, Goshen, IN 46526",
+    "provisional_address": "3212 Elkhart Rd, Goshen, IN 46526",
     "provisional_phone": "(574) 875-8005",
-    "provisional_hours": "6:00 am - 6:00 pm (Mon-Fri)"
+    "provisional_hours": "6:00 am - 6:00 pm (Mon-Fri)",
+    "director": "Brandy Jackson",
+    "director_title": "Center Director"
   },
   {
     "name": "Campbell Street, Valparaiso",
@@ -148,12 +158,14 @@
     "observed_map_queries": [
       "Growing Kids Childcare Center, 3400 Campbell Street, Valparaiso, IN 46383"
     ],
-    "nap_status": "provisional; final citation sheet missing",
+    "nap_status": "matches final citation sheet from Growing Kids, December 14, 2026",
     "provider_render_status": "HTTP 200 app shell only; browser rendering and CRM receipt unverified",
     "source_url": "https://growingkids.com/locations/valparaiso/",
-    "provisional_address": "3400 Campbell Street, Valparaiso, IN 46383",
+    "provisional_address": "3400 Campbell St, Valparaiso, IN 46383",
     "provisional_phone": "(219) 462-7777",
-    "provisional_hours": "5:45 am - 6:00 pm (Mon-Fri)"
+    "provisional_hours": "5:45 am - 6:00 pm (Mon-Fri)",
+    "director": "Jody Ordonez",
+    "director_title": "Center Director"
   },
   {
     "name": "Eastport Centre, Valparaiso",
@@ -174,12 +186,14 @@
     "observed_map_queries": [
       "Little U Academy, 751 Eastport Center Dr, Valparaiso, IN 46383"
     ],
-    "nap_status": "provisional; final citation sheet missing",
+    "nap_status": "matches final citation sheet from Growing Kids, December 14, 2026",
     "provider_render_status": "HTTP 200 app shell only; browser rendering and CRM receipt unverified",
     "source_url": "https://growingkids.com/locations/eastport-in-valparaiso/",
-    "provisional_address": "751 Eastport Center Dr, Valparaiso, IN 46383",
+    "provisional_address": "751 Eastport Centre Dr, Valparaiso, IN 46383",
     "provisional_phone": "(219) 477-5858",
-    "provisional_hours": "6:30 am - 6:00 pm (Mon-Fri)"
+    "provisional_hours": "6:30 am - 6:00 pm (Mon-Fri)",
+    "director": "Angela Buss",
+    "director_title": "Center Director"
   },
   {
     "name": "11th Street, Chesterton",
@@ -200,12 +214,14 @@
     "observed_map_queries": [
       "Growing Kids Childcare Center, 1828 South 11th Street, Chesterton, IN 46304"
     ],
-    "nap_status": "provisional; final citation sheet missing",
+    "nap_status": "matches final citation sheet from Growing Kids, December 14, 2026",
     "provider_render_status": "HTTP 200 app shell only; browser rendering and CRM receipt unverified",
     "source_url": "https://growingkids.com/locations/chesterton/",
-    "provisional_address": "1828 South 11th Street, Chesterton, IN 46304",
+    "provisional_address": "1828 S 11th St, Chesterton, IN 46304",
     "provisional_phone": "(219) 929-5559",
-    "provisional_hours": "5:45 am - 6:00 pm (Mon-Fri)"
+    "provisional_hours": "5:45 am - 6:00 pm (Mon-Fri)",
+    "director": "Robin Wright",
+    "director_title": "Center Director"
   },
   {
     "name": "Miller Drive, Plymouth",
@@ -226,12 +242,14 @@
     "observed_map_queries": [
       "Growing Kids Childcare Center, 2680 Miller Dr., Suite 110, Plymouth, IN 46563"
     ],
-    "nap_status": "provisional; final citation sheet missing",
+    "nap_status": "matches final citation sheet from Growing Kids, December 14, 2026",
     "provider_render_status": "HTTP 200 app shell only; browser rendering and CRM receipt unverified",
     "source_url": "https://growingkids.com/locations/plymouth/",
-    "provisional_address": "2680 Miller Dr., Suite 110, Plymouth, IN 46563",
+    "provisional_address": "2680 Miller Dr #110, Plymouth, IN 46563",
     "provisional_phone": "(574) 914-4334",
-    "provisional_hours": "6:00 am - 6:00 pm (Mon-Fri)"
+    "provisional_hours": "6:00 am - 6:00 pm (Mon-Fri)",
+    "director": "Karla Rosas",
+    "director_title": "Center Director"
   },
   {
     "name": "E 200 North, Warsaw",
@@ -252,11 +270,13 @@
     "observed_map_queries": [
       "Growing Kids Childcare Center,  298 E. 200 North, Warsaw, IN 46582"
     ],
-    "nap_status": "provisional; final citation sheet missing",
+    "nap_status": "matches final citation sheet from Growing Kids, December 14, 2026",
     "provider_render_status": "HTTP 200 app shell only; browser rendering and CRM receipt unverified",
     "source_url": "https://growingkids.com/locations/warsaw/",
-    "provisional_address": "298 E. 200 North, Warsaw, IN 46582",
+    "provisional_address": "298 E 200 N, Warsaw, IN 46582",
     "provisional_phone": "(574) 306-5191",
-    "provisional_hours": "5:30 am - 6:00 pm (Mon-Fri)"
+    "provisional_hours": "5:30 am - 6:00 pm (Mon-Fri)",
+    "director": "Barb Switalski",
+    "director_title": "Center Director"
   }
 ]
